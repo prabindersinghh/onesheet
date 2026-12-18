@@ -247,9 +247,9 @@ Print notes, such as orphans, after the checks.
 
 Rasterize page 1 at 200 dpi with pypdfium2 (`PdfDocument(path)[0].render(scale=200/72).to_pil()`). Fall back to PyMuPDF, then `pdftoppm`. Write, beside the PDF:
 
-- `page.png`: the full page at 200 dpi
-- `page_small.jpg`: the same at 110 dpi, for the whole view
-- `z_top.png` and `z_bottom.png`: the top and bottom halves at 200 dpi, for detail
+- the full page at 200 dpi, as a PNG named `page_full`
+- the same at 110 dpi, as a JPEG named `page_small`, for the whole view
+- the top half and the bottom half at 200 dpi, as PNGs named `page_top` and `page_bottom`, for detail
 
 Also write a `zoom(pdf, x, y, w, h)` helper: a 400 dpi crop in mm, for judging leader landings and small type.
 

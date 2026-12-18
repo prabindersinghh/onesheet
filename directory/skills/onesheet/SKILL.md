@@ -14,14 +14,14 @@ Paths here are relative to this skill's folder. This skill ships no program. You
 
 ## The quality bar
 
-The benchmark folder holds four reference pages, as 150 dpi images. Each is named after its project:
+The level to hold is that of four reference one-pagers about public projects, described here because the skill ships no pictures:
 
-- Glow, a CLI tool. The hero puts raw Markdown behind the terminal it becomes.
-- Memos, a self-hosted web app, written for someone choosing one.
-- HTTPX, a Python library, with the API pulled apart into plates.
-- Whisper, an ML project, on US Letter, for product managers.
+- Glow, a CLI tool. The hero puts raw Markdown behind the terminal it becomes, with thin leader lines to a few real parts of the screen.
+- Memos, a self-hosted web app, written for someone choosing one: a device with a real screen, and a diagram of where a memo goes.
+- HTTPX, a Python library, with its API pulled apart into plates, and the one swappable method in the accent colour.
+- Whisper, an ML project, on US Letter, for product managers: audio and spectrogram plates, and an evaluation table.
 
-Look at them before designing anything. Copy the level of craft, not the layout, colours or fonts. Every page you make should at least match them. If the repo is one of these four projects, keep only the facts you verify yourself and choose a different skeleton and hero.
+Copy the level of craft, not the layout, colours or fonts. Every page you make should at least match that: a hero specific to the project, one real diagram, sourced numbers, one accent colour, and no decoration. If the repo is one of these four projects, keep only the facts you verify yourself and choose a different skeleton and hero.
 
 What they share, and every page needs:
 
@@ -200,7 +200,7 @@ These are starting points. All the test pages ended up as hybrids.
 
 ### Step 7: Critique the real PDF
 
-Always judge the rasterized PDF, never the code that drew it. Look at `out/page_small.jpg` for the whole, then `out/z_top.png` and `out/z_bottom.png` for detail.
+Always judge the rasterized PDF, never the code that drew it. Look at the small whole-page preview first, then at the top-half and bottom-half previews for detail (blueprint section 10).
 
 Fix, then look again, until none of these remain:
 

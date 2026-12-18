@@ -6,11 +6,7 @@ This is the edition listed in the Claude plugin directory. It is made only of in
 
 The [main edition](https://github.com/prabindersinghh/onesheet#readme) in the same repo ships a tested engine with a photographic 3D renderer for Claude Code. Install that one from GitHub if you want the photographic hero.
 
-| HTTPX | Memos | Whisper | Glow |
-|---|---|---|---|
-| ![One-pager for the HTTPX library](skills/onesheet/benchmark/httpx.jpg) | ![One-pager for the Memos web app](skills/onesheet/benchmark/memos.jpg) | ![One-pager for the Whisper ML project](skills/onesheet/benchmark/whisper.jpg) | ![One-pager for the Glow CLI](skills/onesheet/benchmark/glow.jpg) |
-
-These reference pages set the quality bar the skill works to. They're unofficial summaries, not documents from those projects.
+The skill works to the level of four reference one-pagers, written about public projects: HTTPX (a Python library, with its API pulled apart into plates), Memos (a self-hosted web app), Whisper (an ML project, on US Letter) and Glow (a CLI tool, with raw Markdown behind the terminal it becomes). They're unofficial summaries, not documents from those projects.
 
 ## Use
 
